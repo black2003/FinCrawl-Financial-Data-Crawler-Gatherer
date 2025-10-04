@@ -390,7 +390,7 @@ This software is for informational purposes only and should not be used as the s
 
 ## Changelog
 
-### Version 1.0.0
+### Version 0.1.0a
 - Initial release
 - Complete financial data scraping system
 - ML model integration
